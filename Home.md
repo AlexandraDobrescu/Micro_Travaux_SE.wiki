@@ -10,4 +10,4 @@
 * https://www.tutorialspoint.com/python/python_multithreading.htm
 * https://docs.python.org/2/library/multiprocessing.html
 
-La présentation se trouve sur Slideshare(https://www.slideshare.net/)
+La présentation se trouve sur Slideshare : https://www.slideshare.net/gabywld96/application-des-files-dattente-la-simulation-dun-aroport
